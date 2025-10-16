@@ -1,0 +1,131 @@
+You are a senior full-stack engineer.
+Build a modern anime streaming web application using React + TailwindCSS + shadcn/ui.
+Use bun when you can it's faster than npm .{
+  "id": 1,
+  "title": "Episode 1",
+  "videoUrl": "https://video.sibnet.ru/shell.php?videoid=XXXXXX",
+  "downloadUrl": "https://video.sibnet.ru/video/XXXXXX.mp4"
+}
+
+🧩 Tech Stack
+
+React (with functional components and hooks)
+
+TailwindCSS for styling
+
+shadcn/ui for UI components (Button, Card, Input, Skeleton, Dialog, Tabs, etc.)
+
+Lucide-react icons for visuals
+
+Framer Motion for smooth animations and transitions
+
+React Router for navigation
+
+🎯 Main Features
+
+Homepage:
+
+A clean hero section with the app logo and search bar.
+
+A “Trending Anime” and “Latest Updates” section (mocked data).
+
+Cards for each anime with poster, title, and “View Details” button.
+
+Anime Details Page:
+
+Shows anime title, description, release year, genres, and list of episodes.
+
+Episode list is scrollable with episode number and two buttons:
+
+🎥 Watch → goes to the player page
+
+⬇️ Download → opens the download link in a new tab
+
+Episode Player Page:
+
+Embedded video player (iframe) that uses external sources like sibnet.ru.
+
+Example: <iframe src="https://video.sibnet.ru/shell.php?videoid=XXXXXX" />
+
+“Previous” and “Next Episode” navigation buttons.
+
+Responsive layout with fullscreen support.
+
+Search Page:
+
+User can search anime titles (using mock JSON or placeholder API).
+
+Display results in a responsive grid with cards.
+
+Header and Footer:
+
+Sticky navbar with logo, search, and dark/light mode toggle.
+
+Footer with small copyright.
+
+⚙️ Functional Requirements
+
+All data (anime list, episodes, sources) can be mocked as JSON for now.
+
+Each episode object has:
+{
+  "id": 1,
+  "title": "Episode 1",
+  "videoUrl": "https://video.sibnet.ru/shell.php?videoid=XXXXXX",
+  "downloadUrl": "https://video.sibnet.ru/video/XXXXXX.mp4"
+}
+The app doesn’t host any videos; it only embeds or links to them.
+
+Prepare for easy integration later with real APIs (like Anilist, Gogoanime, etc.).
+
+🎨 UI / UX Style
+
+Dark theme by default (use dark: Tailwind classes).
+
+Clean, modern, minimal anime feel — similar to Crunchyroll or Zoro.to.
+
+Smooth animations for page transitions and hover effects.
+
+Use shadcn components for consistent design.
+
+🧱 Project Structure
+src/
+├─ components/
+│  ├─ AnimeCard.jsx
+│  ├─ Player.jsx
+│  ├─ Navbar.jsx
+│  ├─ Footer.jsx
+├─ pages/
+│  ├─ Home.jsx
+│  ├─ AnimeDetails.jsx
+│  ├─ PlayerPage.jsx
+│  ├─ Search.jsx
+├─ data/
+│  ├─ animes.json
+├─ App.jsx
+├─ main.jsx
+└─ index.css
+
+Notes
+
+Add loading skeletons using shadcn/ui Skeleton components.
+
+Use localStorage for dark/light mode persistence.
+
+Include example anime JSON data (e.g., Naruto, One Piece, Jujutsu Kaisen).
+
+Add a small toast notification when user clicks “Download”.
+
+Make sure the site is responsive for mobile and desktop.
+
+✅ Output
+
+Generate production-ready React code for the entire app.
+Use clean, modular code and best practices (hooks, reusable components, type safety if using TypeScript).
+Focus on UI + navigation flow with mock data.
+
+At the end, include:
+
+Instructions to run locally (npm install && npm run dev)
+
+How to replace the video source URLs in the JSON file.

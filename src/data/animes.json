@@ -1,0 +1,167 @@
+{
+  "animes": [
+    {
+      "id": 1,
+      "title": "Jujutsu Kaisen",
+      "description": "A boy swallows a cursed talisman and joins a secret organization of Jujutsu Sorcerers to kill a powerful Curse to save himself.",
+      "poster": "https://cdn.myanimelist.net/images/anime/1370/124134l.jpg",
+      "releaseYear": 2020,
+      "genres": ["Action", "School", "Shounen", "Supernatural"],
+      "rating": 8.5,
+      "status": "Ongoing",
+      "episodes": [
+        {
+          "id": 1,
+          "episodeNumber": 1,
+          "title": "Ryomen Sukuna",
+          "videoUrl": "https://video.sibnet.ru/shell.php?videoid=4821234",
+          "downloadUrl": "https://video.sibnet.ru/video/4821234.mp4"
+        },
+        {
+          "id": 2,
+          "episodeNumber": 2,
+          "title": "For Myself",
+          "videoUrl": "https://video.sibnet.ru/shell.php?videoid=4821235",
+          "downloadUrl": "https://video.sibnet.ru/video/4821235.mp4"
+        },
+        {
+          "id": 3,
+          "episodeNumber": 3,
+          "title": "Girl of Steel",
+          "videoUrl": "https://video.sibnet.ru/shell.php?videoid=4821236",
+          "downloadUrl": "https://video.sibnet.ru/video/4821236.mp4"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "title": "Attack on Titan",
+      "description": "Humanity fights for survival against giant humanoid Titans who devour humans seemingly without reason.",
+      "poster": "https://cdn.myanimelist.net/images/anime/10/47347l.jpg",
+      "releaseYear": 2013,
+      "genres": ["Action", "Drama", "Fantasy", "Military"],
+      "rating": 9.0,
+      "status": "Completed",
+      "episodes": [
+        {
+          "id": 4,
+          "episodeNumber": 1,
+          "title": "To You, in 2000 Years",
+          "videoUrl": "https://video.sibnet.ru/shell.php?videoid=4821237",
+          "downloadUrl": "https://video.sibnet.ru/video/4821237.mp4"
+        },
+        {
+          "id": 5,
+          "episodeNumber": 2,
+          "title": "That Day",
+          "videoUrl": "https://video.sibnet.ru/shell.php?videoid=4821238",
+          "downloadUrl": "https://video.sibnet.ru/video/4821238.mp4"
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "title": "Demon Slayer",
+      "description": "A young boy becomes a demon slayer to avenge his family and cure his sister.",
+      "poster": "https://cdn.myanimelist.net/images/anime/1286/99889l.jpg",
+      "releaseYear": 2019,
+      "genres": ["Action", "Historical", "Shounen", "Supernatural"],
+      "rating": 8.7,
+      "status": "Ongoing",
+      "episodes": [
+        {
+          "id": 6,
+          "episodeNumber": 1,
+          "title": "Cruelty",
+          "videoUrl": "https://video.sibnet.ru/shell.php?videoid=4821239",
+          "downloadUrl": "https://video.sibnet.ru/video/4821239.mp4"
+        },
+        {
+          "id": 7,
+          "episodeNumber": 2,
+          "title": "Trainer Sakonji Urokodaki",
+          "videoUrl": "https://video.sibnet.ru/shell.php?videoid=4821240",
+          "downloadUrl": "https://video.sibnet.ru/video/4821240.mp4"
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "title": "One Piece",
+      "description": "Monkey D. Luffy sets off on an adventure to find the legendary treasure One Piece and become the Pirate King.",
+      "poster": "https://cdn.myanimelist.net/images/anime/6/73245l.jpg",
+      "releaseYear": 1999,
+      "genres": ["Adventure", "Comedy", "Drama", "Shounen"],
+      "rating": 9.1,
+      "status": "Ongoing",
+      "episodes": [
+        {
+          "id": 8,
+          "episodeNumber": 1,
+          "title": "I'm Luffy! The Man Who Will Become the Pirate King!",
+          "videoUrl": "https://video.sibnet.ru/shell.php?videoid=4821241",
+          "downloadUrl": "https://video.sibnet.ru/video/4821241.mp4"
+        },
+        {
+          "id": 9,
+          "episodeNumber": 2,
+          "title": "The Great Swordsman Appears!",
+          "videoUrl": "https://video.sibnet.ru/shell.php?videoid=4821242",
+          "downloadUrl": "https://video.sibnet.ru/video/4821242.mp4"
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "title": "Death Note",
+      "description": "A high school student discovers a supernatural notebook that allows him to kill anyone by writing their name.",
+      "poster": "https://cdn.myanimelist.net/images/anime/9/9453l.jpg",
+      "releaseYear": 2006,
+      "genres": ["Psychological", "Supernatural", "Thriller"],
+      "rating": 9.0,
+      "status": "Completed",
+      "episodes": [
+        {
+          "id": 10,
+          "episodeNumber": 1,
+          "title": "Rebirth",
+          "videoUrl": "https://video.sibnet.ru/shell.php?videoid=4821243",
+          "downloadUrl": "https://video.sibnet.ru/video/4821243.mp4"
+        },
+        {
+          "id": 11,
+          "episodeNumber": 2,
+          "title": "Confrontation",
+          "videoUrl": "https://video.sibnet.ru/shell.php?videoid=4821244",
+          "downloadUrl": "https://video.sibnet.ru/video/4821244.mp4"
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "title": "Naruto",
+      "description": "Naruto Uzumaki, a ninja with a sealed demon fox within him, wants to become the leader of his village.",
+      "poster": "https://cdn.myanimelist.net/images/anime/13/17405l.jpg",
+      "releaseYear": 2002,
+      "genres": ["Action", "Adventure", "Martial Arts", "Shounen"],
+      "rating": 8.3,
+      "status": "Completed",
+      "episodes": [
+        {
+          "id": 12,
+          "episodeNumber": 1,
+          "title": "Enter: Naruto Uzumaki!",
+          "videoUrl": "https://video.sibnet.ru/shell.php?videoid=4821245",
+          "downloadUrl": "https://video.sibnet.ru/video/4821245.mp4"
+        },
+        {
+          "id": 13,
+          "episodeNumber": 2,
+          "title": "My Name is Konohamaru!",
+          "videoUrl": "https://video.sibnet.ru/shell.php?videoid=4821246",
+          "downloadUrl": "https://video.sibnet.ru/video/4821246.mp4"
+        }
+      ]
+    }
+  ]
+}
